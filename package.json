@@ -1,0 +1,11 @@
+{
+  "name": "my-node-app",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №11: установка и настройка Node.js и NPM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Бартош Любомила",
+  "license": "ISC"
+}
